@@ -268,7 +268,7 @@ Authorization: Bearer <jwt>
 
 ## Endpoints
 
-La API expone **29 operaciones**. El documento generado en [OpenAPI](http://localhost:5080/openapi/v1.json) incluye esquemas de respuesta, códigos HTTP, Bearer JWT por operación, enums y los parámetros obligatorios de reportes. [Scalar](http://localhost:5080/scalar/v1) permite explorarlo. Registro y login son públicos; las otras 27 operaciones requieren autenticación y los permisos indicados abajo. En la API temporal de Bruno, utilizar el puerto 5081.
+Los controladores de la línea base declaran **31 atributos HTTP** según un recuento estático. La cifra anterior de **29 operaciones** no se ha cotejado con el OpenAPI generado en una ejecución actual. El documento [OpenAPI](http://localhost:5080/openapi/v1.json), cuando la API esté iniciada, incluye esquemas de respuesta, códigos HTTP, seguridad Bearer por operación, enums y parámetros de reportes; [Scalar](http://localhost:5080/scalar/v1) permite explorarlo. Registro y login son públicos; las demás acciones declaradas en los controladores requieren autenticación según los permisos indicados abajo. Para la API temporal de Bruno, utilizar el puerto 5081.
 
 OpenAPI es la referencia técnica del contrato HTTP actual; las fichas académicas anteriores conservan propuestas de trazabilidad de etapas previas.
 
@@ -468,6 +468,8 @@ dotnet test Lumen.slnx -c Release --no-build --no-restore
 Las pruebas unitarias usan xUnit y Moq sin base de datos. Las pruebas de integración usan WebApplicationFactory y bases SQLite únicas en el directorio temporal, con pooling deshabilitado y limpieza al finalizar. Las pruebas de migración de CU-06 usan SQLite en memoria. No utilizan las bases lumen.db de desarrollo.
 
 La cuarta ronda aprobó **389 pruebas** (102 unitarias y 287 de integración), con SDK 10.0.403 y runtime 10.0.14. Incluye concurrencia, recuperación, historial de auditoría, republicación, paginación, seguridad, el límite de transporte en Kestrel y cinco migraciones en SQLite temporal. Las fábricas de integración generan sus claves en memoria.
+
+El cierre local posterior de la ronda de riesgo bajo registró **433 pruebas .NET** (103 unitarias y 330 de integración), además de 12 pruebas del prototipo, lint y build. Véanse el [cierre de auditoría](../AUDITORIA_Y_PLAN_DE_CORRECCIONES.md) y el [seguimiento docente](../SEGUIMIENTO_ISSUES_DOCENTE.md). Estos resultados pertenecen a esa ronda histórica y no se atribuyen al workflow remoto #22.
 
 Las suites EnrollmentCreationServiceTests, EnrollmentCreationIntegrationTests y EnrollmentPersistenceIntegrationTests verifican CU-06, incluyendo HTTP, identidad JWT, persistencia sin alterar cursos/revisiones/módulos, concurrencia, carreras con pausa/finalización, nueva solicitud tras rechazo/cancelación, progreso separado y migración de datos existentes.
 

@@ -4,6 +4,8 @@ LUMEN es un proyecto académico de **Práctica Profesionalizante I**, de la Tecn
 
 **[Guía del backend: instalación, configuración, ejecución y pruebas](4-Codigo/README.md)**
 
+**[Instrucciones generales para trabajar con Codex](AGENTS.md)**
+
 ## Contenido
 
 - [Descripción y objetivo](#descripción-y-objetivo)
@@ -110,7 +112,7 @@ La API aplica migraciones al iniciar. **Development y Testing** permiten datos d
 
 ## Documentación y pruebas de la API
 
-La API expone **29 operaciones HTTP**. Con la instancia local iniciada en el puerto 5080:
+En los controladores de la línea base se identifican **31 atributos HTTP** mediante recuento estático. Este número aún no se cotejó con el OpenAPI generado en una ejecución actual; la cifra de **29 operaciones** corresponde a una descripción anterior. Con la instancia local iniciada en el puerto 5080:
 
 - **OpenAPI:** `http://localhost:5080/openapi/v1.json`, con esquemas, respuestas, seguridad por operación, enumeraciones y parámetros.
 - **Scalar:** `http://localhost:5080/scalar/v1`, para explorar los contratos y realizar solicitudes.
@@ -120,12 +122,14 @@ El recorrido **`00-Exposicion` contiene 19 solicitudes ordenadas**: autenticar l
 
 La cuarta ronda aprobó **389 pruebas .NET** (102 unitarias y 287 de integración) sobre bases SQLite temporales. El prototipo aprobó diez pruebas, lint y build. La [verificación de CI](.github/workflows/verification.yml) incluye ambos proyectos.
 
+El cierre local posterior de la ronda de riesgo bajo documentó **433 pruebas .NET** (103 unitarias y 330 de integración) y 12 pruebas del prototipo. Son resultados históricos de esa ronda, registrados en [la auditoría](AUDITORIA_Y_PLAN_DE_CORRECCIONES.md) y el [seguimiento docente](SEGUIMIENTO_ISSUES_DOCENTE.md); no corresponden a una ejecución actual ni se atribuyen al workflow remoto #22.
+
 La quinta ronda incorpora las políticas aprobadas de datos argentinos, límites de cursos y cupo efectivo. La API registra el motivo al rechazar pendientes durante la finalización. Los resultados de las verificaciones de esta ronda constan en [la auditoría](AUDITORIA_Y_PLAN_DE_CORRECCIONES.md).
 
 El [seguimiento de auditoría](AUDITORIA_Y_PLAN_DE_CORRECCIONES.md) conserva los 33 hallazgos, la matriz de trazabilidad y la revisión de CU-01 a CU-16.
 
 El [seguimiento de las 20 issues docentes](SEGUIMIENTO_ISSUES_DOCENTE.md) registra las rondas por riesgo y la evidencia de cada corrección.
-Las 20 issues docentes #14–#33 están verificadas localmente: las rondas ALTO y MEDIO ya están integradas en `main`; la ronda BAJO #26–#33 está preparada en `fix/issues-riesgo-bajo` para revisión. El backend limita el cupo a 1–10.000 alumnos y usa un contador numérico para la concurrencia de cursos. La guía del backend explica la migración y el aprovisionamiento del primer Administrador según el entorno.
+Al cierre documental del **16/11/2026**, las 20 issues docentes #14–#33 figuraban cerradas en GitHub y las rondas ALTO, MEDIO y BAJO estaban integradas en `main` mediante los PR #34, #35 y #36. La auditoría independiente clasificó 17 como verificadas y tres como verificadas con observaciones (#14, #30 y #32). El backend limita el cupo a 1–10.000 alumnos y usa un contador numérico para la concurrencia de cursos. La guía del backend explica la migración y la política de aprovisionamiento del primer Administrador según el entorno; el repositorio no incluye un procedimiento productivo implementado y verificado.
 
 ## Prototipo frontend
 
