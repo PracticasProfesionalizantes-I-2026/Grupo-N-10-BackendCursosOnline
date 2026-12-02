@@ -134,17 +134,18 @@ El PR #37 cerró la documentación. Estos estados y dictámenes son **evidencia 
 - Los resultados de 389 y 433 pruebas se presentan como verificaciones históricas de rondas distintas.
 - La política del primer Administrador productivo se distingue del procedimiento operativo todavía pendiente.
 
-### J.3. Estado de la consolidación local
+### J.3. Estado de la consolidación documental
 
-- **P07-B:** se creó este contexto y se corrigieron puntualmente ambos README.
-- **P08:** se creó el `AGENTS.md` general de la raíz, sin modificar el específico del backend.
-- **P09:** se ejecutó y revisó la auditoría documental; identificó LM-DOC-001 y LM-DOC-002.
-- **P10:** se completaron las correcciones de ambos hallazgos y la coordinación las aprobó.
-- **P11-A:** preparación del respaldo documental autorizada; el commit, la publicación de la rama y el PR deben verificarse por separado.
-- **P11-B:** prueba de continuidad desde una conversación nueva pendiente.
-- **P11-C:** cierre oficial pendiente.
+- **P01–P10, incluido P07-B:** completados y aprobados por la coordinación. En P07-B se creó este contexto y se corrigieron puntualmente ambos README; P08 incorporó el `AGENTS.md` general; P09 identificó LM-DOC-001 y LM-DOC-002, corregidos en P10.
+- **P11-A:** respaldo e integración documental completados. El commit [`194132ec0a344809b3309790ed805d435c3f58f6`](https://github.com/PracticasProfesionalizantes-I-2026/Grupo-N-10-BackendCursosOnline/commit/194132ec0a344809b3309790ed805d435c3f58f6) se integró mediante el [PR #38](https://github.com/PracticasProfesionalizantes-I-2026/Grupo-N-10-BackendCursosOnline/pull/38), cuyo merge es [`f7f78a6d9ff7da3e2e4772bbeb3248010c392a17`](https://github.com/PracticasProfesionalizantes-I-2026/Grupo-N-10-BackendCursosOnline/commit/f7f78a6d9ff7da3e2e4772bbeb3248010c392a17).
+- **P11-B:** prueba independiente de continuidad realizada el 02/12/2026 desde una nueva conversación de Codex, con el repositorio local sincronizado y sin modificar archivos. Recuperó ambos `AGENTS.md`, los 25 identificadores DH, los 16 casos de uso históricos, la arquitectura, las invariantes y las evidencias históricas. La coordinación la evaluó con **98/100** y dictamen **APTO**, sin incumplimientos críticos informados.
+- **P11-C:** este registro de cierre queda preparado; su integración y la confirmación final de la coordinación permanecen pendientes. El cierre podrá reconocerse tras integrar este registro y recibir esa confirmación, sin alterar la línea base académica.
 
-Esta sección registra el estado al preparar P11-A, antes del commit y del PR. Los cambios documentales son posteriores a la línea base académica `f5a4c4f52ab2c1b1cf5cd01fafb2cf25331cd123`; su eventual publicación en una rama no implica integración en `main` ni una nueva aprobación docente. No alterar retrospectivamente los informes históricos para hacerlos parecer resultados actuales.
+La puntuación de P11-B es una evaluación cualitativa de recuperación de contexto: no sustituye el dictamen académico histórico «APTO CON OBSERVACIONES», ni constituye una nueva aprobación docente o validación funcional. La línea base académica continúa siendo `f5a4c4f52ab2c1b1cf5cd01fafb2cf25331cd123`. Preservar los registros históricos de auditoría y sus límites; DOC-003 sigue bloqueado por criterio académico externo.
+
+#### Punto de continuación
+
+No existe un roadmap personal aprobado. Antes de iniciar otro trabajo, definir si su objetivo es académico, de mantenimiento o personal; precisar alcance y autorizaciones; evaluar cómo preservar y separar la entrega académica; seleccionar las verificaciones técnicas necesarias; y establecer prioridades. Figma, rediseño visual, responsive, accesibilidad, animaciones, integración frontend–API e infraestructura productiva siguen siendo posibilidades sujetas a decisión posterior. Este cierre no autoriza una rama personal, fork, copia independiente ni cambios funcionales.
 
 ## K. Posibles desarrollos futuros
 
